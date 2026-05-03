@@ -8,7 +8,7 @@
 - 💻 Building things on the web, learning from every pixel
 - 🤖 Exploring the world of AI and technology
 - 🎯 Goal: Self-improvement through curiosity and creativity
-- ⚡ Fun fact: I'm an introvert, dendrophile, animal lover, and a football enthusiast
+- ⚡ Fun fact: I'm an ambivert, animal lover, and a football enthusiast
 
 ---
 
@@ -40,7 +40,6 @@
 <img alt="HTML5" src="https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white" />
 <img alt="CSS3" src="https://img.shields.io/badge/-CSS3-1572B6?style=flat&logo=css3&logoColor=white" />
 <img alt="JavaScript" src="https://img.shields.io/badge/-JavaScript-eed718?style=flat&logo=javascript&logoColor=ffffff" />
-<img alt="Python" src="https://img.shields.io/badge/-Python-0066cc?style=flat&logo=python&logoColor=white" />
 <img alt="C & C++" src="https://img.shields.io/badge/-C%20&%20C++-659ad2?style=flat&logo=c%2B%2B&logoColor=ffffff" />
 <img alt="PHP" src="https://img.shields.io/badge/-PHP-615fff?style=flat&logo=php&logoColor=white" />
 
@@ -58,7 +57,7 @@
 <img alt="TailwindCSS" src="https://img.shields.io/badge/-Tailwind%20CSS-20B2AA?style=flat&logo=tailwindcss&logoColor=white" />
 <img alt="WordPress" src="https://img.shields.io/badge/-WordPress-21759B?style=flat&logo=wordpress&logoColor=white" />
 <img alt="Elementor" src="https://img.shields.io/badge/-Elementor-92003B?style=flat&logo=elementor&logoColor=white" />
-<img alt="Illustrator" src="https://img.shields.io/badge/-Illustrator-FF8C00?style=flat&logo=adobeillustrator&logoColor=800000" />
+<img alt="Figma" src="https://img.shields.io/badge/-Figma-FF8C00?style=flat&logo=adobeillustrator&logoColor=800000" />
 
 </div>
 
@@ -80,9 +79,4 @@
 
 ---
 
-### 📊 GitHub Stats:
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Swoad-11&show_icons=true&theme=tokyonight&hide_border=true" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Swoad-11&layout=compact&theme=tokyonight&hide_border=true" height="160" />
-</div>
