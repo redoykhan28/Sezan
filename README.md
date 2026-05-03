@@ -1,4 +1,4 @@
-![Profile Views](https://komarev.com/ghpvc/?username=Swoad-11&color=blueviolet)
+![Profile Views](https://komarev.com/ghpvc/?username=redoykhan28&color=blueviolet)
 
 ## Hi there, I'm Sezan 👋
 ### Passionate Web Developer | React & WordPress
