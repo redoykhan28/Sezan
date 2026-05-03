@@ -74,7 +74,7 @@
 ### 🏆 GitHub Trophies:
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Swoad-11&theme=tokyonight&no-frame=true&row=1&column=6" />
+  <img src="https://github-profile-trophy.vercel.app/?username=redoykhan28&theme=tokyonight&no-frame=true&row=1&column=6" />
 </div>
 
 ---
